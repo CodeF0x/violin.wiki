@@ -6,5 +6,5 @@
 ***
 
 
-1. I want to download Violin for Linux, but there's only a .deb-package on the website.
+1. [I want to download Violin for Linux, but there's only a .deb-package on the website.](https://github.com/CodeF0x/violin/wiki/Violin-on-Linux-(not-Debian))
 2. [Media keys of my keyboard are not working.](https://github.com/CodeF0x/violin/wiki/Media-keys-not-working)
