@@ -7,4 +7,4 @@
 
 
 1. I want to download Violin for Linux, but there's only a .deb-package on the website.
-2. I want to use the media keys of my keyboard, but it's not working.
+2. [Media keys of my keyboard are not working.](https://github.com/CodeF0x/violin/wiki/Media-keys-not-working)
