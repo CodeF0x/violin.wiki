@@ -9,4 +9,4 @@ On **Mac**, [make sure Violin has been authorized as a trusted accessibility cli
 
 ***
 
-On **any other operating system other than mac**, please check if there is already another app running that might use the media keys of your keyboard (e.g. Spotify, another music player, etc.). If yes, close all those apps and restart Violin. Media keys will work then.
+On **any other operating system including mac**, please check if there is already another app running that might use the media keys of your keyboard (e.g. Spotify, another music player, etc.). If yes, close all those apps and restart Violin. Media keys will work then.
