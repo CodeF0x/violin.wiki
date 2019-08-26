@@ -1,6 +1,6 @@
 ### Problem
 
-Sometimes it can happen that the keyboards media keys to not work with Violin.
+Sometimes it can happen that the keyboards media keys do not work with Violin.
 
 ### Possible solutions
 
